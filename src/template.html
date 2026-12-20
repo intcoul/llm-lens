@@ -1,0 +1,24 @@
+<section id="lens-copy-location" lang="ru" data-path="{{path}}" aria-label="{{name}}">
+<template class="check-template">
+  <svg class="copy-check" aria-hidden="true" focusable="false" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path pathLength="1" d="M1.3 6.2 4.5 9.2 10.7 2.8"></path></svg>
+</template>
+<div class="heading">
+  <button class="filename cursor-interaction" type="button" aria-label="Скопировать путь к {{name}}">
+    <span class="symbol" aria-hidden="true">
+{{icon}}
+    </span>
+    <span class="label">{{name}}</span>
+  </button>
+  <button type="button" class="file-note cursor-interaction" aria-label="Заметка по файлу" aria-expanded="false" aria-controls="model-note">
+    <svg width="14" height="14" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <path d="M5 2.5h10a2.5 2.5 0 0 1 2.5 2.5v7L12 17.5H5A2.5 2.5 0 0 1 2.5 15V5A2.5 2.5 0 0 1 5 2.5Z"></path>
+      <path d="M12 17.5V14a2 2 0 0 1 2-2h3.5M6 6.6h8M6 10h4"></path>
+    </svg>
+  </button>
+  <span class="announcement" role="status" aria-live="polite"></span>
+</div>
+<div class="file-body">
+  <aside class="hint general" id="model-note" hidden>{{note}}</aside>
+  <div class="lines" style="--digits:{{digits}}">{{rows}}</div>
+</div>
+</section>
